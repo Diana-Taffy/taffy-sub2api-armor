@@ -1,0 +1,9 @@
+﻿node_modules/
+*.log
+logs/
+.env
+config.json
+test/last-body.json
+test/last-upstream-body.json
+__pycache__/
+*.pyc

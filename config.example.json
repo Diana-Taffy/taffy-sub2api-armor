@@ -1,0 +1,32 @@
+{
+  "port": 8443,
+  "bind": "127.0.0.1",
+
+  "persona": "提示词/DeepSeek破甲提示词.md",
+  "recipe": "off",
+  "injectMode": "system",
+  "maxTokensFloor": 16384,
+  "maxTokensRetry": 32768,
+  "deadWords": false,
+  "keepClientSystem": false,
+  "selfHeal": 5,
+  "headLen": 200,
+
+  "auth": {
+    "enabled": true,
+    "keys": [
+      { "key": "sk-你的客户key", "label": "default" }
+    ]
+  },
+
+  "models": ["deepseek-v4.1-flash"],
+
+  "upstream": [
+    {
+      "label": "主线路",
+      "base": "https://api.your-upstream.example/v1",
+      "key": "sk-你的上游key",
+      "models": ["*"]
+    }
+  ]
+}
