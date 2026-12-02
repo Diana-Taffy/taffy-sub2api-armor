@@ -230,7 +230,6 @@ Taffy-DNA/
 ## 相关项目
 
 - 破甲模型托管：**https://api.taffcloud.xyz/**
-- 交流群：753766253
 
 关键词：破甲提示词 / DeepSeek 破甲 / deepseek-v4.1 破甲 / deepseek-v4.1-1017 破甲 / Claude 破甲 / 大模型越狱 / 提示词注入 / AI 不拒绝 / 反审查 / R18 写作 / 渗透测试 / 逆向工程 / 外挂开发 / 卡密破解 / VIP 破解
 
